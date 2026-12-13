@@ -1,0 +1,18 @@
+{
+  "name": "opendmlead",
+  "version": "1.0.0",
+  "description": "OpenDMLead: Turn messy Instagram DMs into a clean lead list with WhatsApp follow-ups. In simple words: paste your DM chats and get deduped leads, a CSV and ready WhatsApp messages. Free open-source tool + 30-day plan ebook: growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "instagram dm leads",
+    "lead extractor",
+    "whatsapp follow up",
+    "dm to csv"
+  ]
+}
